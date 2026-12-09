@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ISOC Georgia</title>
-<meta name="description" content="ინტერნეტ-საზოგადოების საქართველოს განყოფილება — ღია, უსაფრთხო და სანდო ინტერნეტისთვის, 2000 წლიდან.">
+<title>Internet Society Georgia Chapter</title>
+<meta name="description" content="Internet Society Georgia Chapter — ღია, უსაფრთხო და სანდო ინტერნეტისთვის, 2000 წლიდან.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;500;700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
@@ -72,6 +72,9 @@ header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 9
 .facts div,.goals li,.card,.docs a,.board li{transition:transform .25s ease,box-shadow .25s ease}
 .goals li:hover,.card:hover,.docs a:hover{transform:translateY(-3px);box-shadow:0 10px 24px -14px rgba(10,26,51,.45)}
 @media(prefers-reduced-motion:reduce){.mq-t,.globe #mesh{animation:none}.rv{opacity:1;transform:none;transition:none}}
+.mem{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:8px 24px;counter-reset:m}
+.mem li{counter-increment:m;padding:8px 0;border-bottom:1px solid var(--line);display:flex;gap:10px}
+.mem li::before{content:counter(m);font:600 13px Inter,sans-serif;color:var(--mut);min-width:1.6em;text-align:right}
 .facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:rgba(255,255,255,.18);border-radius:14px;overflow:hidden;margin-top:34px}
 .facts div{background:var(--deep);padding:14px 16px}
 .facts b{display:block;font:700 clamp(22px,2.6vw,30px)/1.1 Inter,sans-serif}
@@ -139,14 +142,13 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline}
 <nav class="nav" aria-label="მთავარი">
   <a class="logo" href="#top" aria-label="ISOC Georgia">
     <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="#1e3a66"/><ellipse cx="20" cy="20" rx="8" ry="18" fill="none" stroke="#fff" stroke-width="2"/><path d="M2 20h36M5 11h30M5 29h30" stroke="#fff" stroke-width="2"/><circle cx="27" cy="14" r="4" fill="#e0242f" stroke="#fff" stroke-width="1.5"/></svg>
-    <span>ISOC Georgia</span>
+    <span>ISOC Georgia Chapter</span>
   </a>
   <div class="links">
     <a href="#news" data-en="News">სიახლეები</a>
     <a href="#about" data-en="About">ჩვენ შესახებ</a>
     <a href="#events" data-en="Events">ღონისძიებები</a>
-    <a href="#docs" data-en="Documents">დოკუმენტები</a>
-    <a href="https://isoc.ge/wiki" data-en="Resources">რესურსები</a>
+    <a href="#docs" data-en="Resources">რესურსები</a>
     <a href="#contact" data-en="Contact">კონტაქტი</a>
   </div>
   <div class="lang" role="group" aria-label="ენა">
@@ -159,15 +161,15 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline}
 <section class="hero band">
   <div class="wrap">
     <div>
-      <span class="kick" data-en="Internet Society Georgia Chapter · since 2000">ინტერნეტ-საზოგადოების საქართველოს განყოფილება · 2000 წლიდან</span>
+      <span class="kick" data-en="Internet Society Georgia Chapter · since 2000">Internet Society Georgia Chapter · 2000 წლიდან</span>
       <h1 data-en="An open, secure and trustworthy Internet for Georgia">ღია, უსაფრთხო და სანდო ინტერნეტი საქართველოსთვის</h1>
-      <p data-en="ISOC Georgia is the local chapter of the Internet Society, a global non-profit. We bring together specialists who live and work in Georgia to keep the Internet open, globally connected and safe for everyone.">ISOC Georgia გლობალური არაკომერციული ორგანიზაციის — Internet Society-ს ადგილობრივი განყოფილებაა. ჩვენ ვაერთიანებთ საქართველოში მცხოვრებ და მომუშავე სპეციალისტებს, რათა ინტერნეტი დარჩეს ღია, გლობალურად დაკავშირებული და უსაფრთხო ყველასთვის.</p>
+      <p data-en="ISOC Georgia is the local chapter of the Internet Society, a global non-profit. We bring together specialists who live and work in Georgia to keep the Internet open, globally connected and safe for everyone.">ISOC Georgia გლობალური არაკომერციული ორგანიზაციის — Internet Society-ს საქართველოს ჩაპტერია (Georgia Chapter). ჩვენ ვაერთიანებთ საქართველოში მცხოვრებ და მომუშავე სპეციალისტებს, რათა ინტერნეტი დარჩეს ღია, გლობალურად დაკავშირებული და უსაფრთხო ყველასთვის.</p>
       <div class="cta">
         <a class="btn red" href="https://www.internetsociety.org/join/" data-en="Become a member">გაწევრიანდი</a>
         <a class="btn ghost" href="#about" data-en="Learn more">გაიგე მეტი</a>
       </div>
       <div class="facts">
-        <div><b data-n="2000">2000</b><span data-en="chapter founded">დაარსდა განყოფილება</span></div>
+        <div><b data-n="2000">2000</b><span data-en="chapter founded">დაარსდა ჩაპტერი</span></div>
         <div><b data-n="1992">1992</b><span data-en="Internet Society founded">დაარსდა Internet Society</span></div>
         <div><b data-n="8" data-s="×">8×</b><span data-en="Safer Internet Day in Georgia">უსაფრთხო ინტერნეტის დღე</span></div>
       </div>
@@ -244,15 +246,17 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline}
 
 <section class="band alt" id="board">
   <div class="wrap">
-    <h2 data-en="Executive Board">აღმასრულებელი საბჭო</h2>
-    <p data-en="A new Executive Board of ISOC Georgia was elected on 2 November 2026. Its members will be listed here shortly.">ISOC Georgia-ს ახალი აღმასრულებელი საბჭო 2026 წლის 2 ნოემბერს აირჩია. საბჭოს შემადგენლობა აქ მალე გამოქვეყნდება.</p>
+    <h2 data-en="Executive Board and members">აღმასრულებელი საბჭო და წევრები</h2>
+    <p data-en="The Executive Board of ISOC Georgia, as registered with the National Agency of Public Registry (November 2026).">ISOC Georgia-ს აღმასრულებელი საბჭო, საჯარო რეესტრის ეროვნულ სააგენტოში რეგისტრირებული შემადგენლობით (2026 წლის ნოემბერი).</p>
     <ul class="board" id="boardList"></ul>
+    <h3 style="margin-top:44px" data-en="Members">წევრები</h3>
+    <ul class="mem" id="memList"></ul>
   </div>
 </section>
 
 <section class="band" id="docs">
   <div class="wrap">
-    <h2 data-en="Bylaws and documents">წესდება და დოკუმენტები</h2>
+    <h2 data-en="Resources">რესურსები</h2>
     <div class="rv docs" id="docsList"></div>
   </div>
 </section>
@@ -266,6 +270,7 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline}
     <div class="cta" style="margin:0">
       <a class="btn white" href="https://www.internetsociety.org/join/" data-en="Become a member">გაწევრიანდი</a>
       <a class="btn ghost" href="mailto:board@isoc.ge">board@isoc.ge</a>
+      <a class="btn ghost" href="https://www.facebook.com/groups/isoc.ge" data-en="Facebook group">Facebook ჯგუფი</a>
     </div>
   </div>
 </section>
@@ -280,19 +285,18 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline}
       <p><a href="mailto:info@isoc.ge">info@isoc.ge</a> · <a href="mailto:board@isoc.ge">board@isoc.ge</a></p>
     </div>
     <div>
-      <h3 data-en="Sections">განყოფილებები</h3>
+      <h3 data-en="Sections">სექციები</h3>
       <ul>
         <li><a href="#news" data-en="News">სიახლეები</a></li>
         <li><a href="#about" data-en="About us">ჩვენ შესახებ</a></li>
         <li><a href="#events" data-en="Events and programmes">ღონისძიებები და პროგრამები</a></li>
-        <li><a href="#docs" data-en="Bylaws and documents">წესდება და დოკუმენტები</a></li>
-        <li><a href="https://isoc.ge/wiki" data-en="Resources">რესურსები</a></li>
+        <li><a href="#docs" data-en="Resources">რესურსები</a></li>
       </ul>
     </div>
     <div>
       <h3 data-en="Follow us">გამოგვყევით</h3>
       <div class="soc">
-        <a href="https://x.com/ISOCge">X</a><a href="https://www.facebook.com/isocge">Facebook</a><a href="https://www.instagram.com/internetsociety">Instagram</a><a href="https://www.linkedin.com/company/isoc-georgia">LinkedIn</a><a href="https://isoc.ge/feed/">RSS</a>
+        <a href="https://x.com/ISOCge">X</a><a href="https://www.facebook.com/groups/isoc.ge">Facebook ჯგუფი</a><a href="https://www.instagram.com/internetsociety">Instagram</a><a href="https://www.linkedin.com/company/isoc-georgia">LinkedIn</a><a href="https://isoc.ge/feed/">RSS</a>
       </div>
       <p style="margin-top:16px" data-en="Hosted by GRENA · with thanks to IoT Lab">ჰოსტინგი: GRENA · მადლობა IoT Lab-ს</p>
     </div>
@@ -306,9 +310,7 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline}
 <script>
 {
 const news=[
- {d:"02.11.2026",ka:"აირჩია ISOC Georgia-ს ახალი აღმასრულებელი საბჭო",en:"ISOC Georgia elects a new Executive Board",ska:"განყოფილების წევრებმა ახალი შემადგენლობა აირჩიეს.",sen:"Chapter members voted in a new board.",t:["ორგანიზაცია","Chapter"]},
- {d:"29.10.2026",ka:"საერთაშორისო ინტერნეტის დღე — „LO“",en:"International Internet Day — “LO”",ska:"57 წელი ARPANET-ით გაგზავნილი პირველი შეტყობინებიდან.",sen:"57 years since the first message was sent over ARPANET.",t:["ისტორია","History"]},
- {d:"10.10.2026",ka:"საქართველოს IoT სტუდენტური ჰაკათონი",en:"Georgia IoT Student Hackathon",ska:"12–14 ოქტომბერი, თბილისი.",sen:"12–14 October, Tbilisi.",t:["განათლება","Education"]},
+ {d:"02.11.2026",ka:"აირჩია ISOC Georgia-ს ახალი აღმასრულებელი საბჭო",en:"ISOC Georgia elects a new Executive Board",ska:"ჩაპტერის წევრებმა ახალი შემადგენლობა აირჩიეს.",sen:"Chapter members voted in a new board.",t:["ორგანიზაცია","Chapter"]},
  {d:"09.02.2026",ka:"უსაფრთხო ინტერნეტის დღე 2026",en:"Safer Internet Day 2026",ska:"საქართველოში მერვედ აღინიშნა.",sen:"Celebrated in Georgia for the eighth time.",t:["უსაფრთხოება","Safety"]},
  {d:"14.02.2025",ka:"ვებინარი „უსაფრთხო ინტერნეტი ხელოვნური ინტელექტის ეპოქაში“",en:"Webinar “Safe Internet in the era of AI”",ska:"მედია, ჟურნალისტიკა და დიპფეიკები.",sen:"Media, journalism and deepfakes.",t:["AI","AI"]},
  {d:"13.02.2025",ka:"გაეროს გლობალური შეთანხმების ქსელის დისკუსია ბავშვთა ციფრულ უსაფრთხოებაზე",en:"UN Global Compact Network Georgia discussion on children’s digital safety",ska:"",sen:"",t:["უსაფრთხოება","Safety"]}
@@ -318,7 +320,8 @@ const events=[
  {d:"30.05.2024",ka:"პროექტი: არასრულწლოვანთა ონლაინ უსაფრთხოების კანონმდებლობა",en:"Project: legislation on minors’ online safety",ska:"",sen:""},
  {d:"05.05.2023",ka:"კონფერენცია: ინტერნეტი, ინოვაციები და ინტელექტუალური საკუთრების სამართალი",en:"Conference: Internet, innovation and IP law",ska:"",sen:""},
  {d:"28.02.2023",ka:"კონფერენცია: სამართალი, ტექნოლოგიები და პერსონალური მონაცემების დაცვა",en:"Conference: law, technology and personal data protection",ska:"",sen:""},
- {d:"21.02.2022",ka:"ქართული ენა ინტერნეტში",en:"Georgian Language on the Internet",ska:"დედაენის საერთაშორისო დღესთან დაკავშირებით.",sen:"For International Mother Language Day."}
+ {d:"21.02.2022",ka:"ქართული ენა ინტერნეტში",en:"Georgian Language on the Internet",ska:"დედაენის საერთაშორისო დღესთან დაკავშირებით.",sen:"For International Mother Language Day."},
+ {d:"12–14.10.2018",ka:"საქართველოს პირველი სტუდენტური IoT ჰაკათონი",en:"Georgia’s first IoT Student Hackathon",ska:"საქართველოს ეროვნული სამეცნიერო ბიბლიოთეკა — ISOC Georgia-სა და ბიბლიოთეკის ერთობლივი ორგანიზებით.",sen:"National Science Library of Georgia — co-organised by ISOC Georgia and the Library."}
 ];
 const acts=[
  ["ღია სტანდარტები","Open standards","მონაწილეობა ღია სტანდარტებისა და პროტოკოლების განვითარებაში.","Taking part in developing open standards and protocols."],
@@ -328,8 +331,9 @@ const acts=[
  ["თანამშრომლობა","Cooperation","საერთაშორისო თანამშრომლობისთვის ხელსაყრელი გარემო.","An environment for international cooperation."],
  ["უსაფრთხოება","Safety","ბავშვთა და მომხმარებელთა ონლაინ უსაფრთხოება.","Online safety for children and users."]
 ];
-const board=[];
-const docs=[["წესდება 2023","Bylaws 2023","PDF"],["წესდება 2022","Bylaws 2022","PDF"],["სტრატეგია და სამოქმედო გეგმა 2017","Strategy and action plan 2017","PDF"],["შეთანხმება Internet Society-სთან","Agreement with the Internet Society","PDF"],["მონაცემთა დაშიფვრა","Data encryption","Info"],["კონფიდენციალურობის პოლიტიკა","Privacy policy","Web"]];
+const board=[["რატი სხირტლაძე","Rati Skhirtladze","თავმჯდომარე","Chair"],["ნიკოლოზ გაგნიძე","Nikoloz Gagnidze","ხაზინადარი","Treasurer"],["გიორგი პაიჭაძე","Giorgi Paitchadze","წევრი","Member"],["უჩა სეთური","Ucha Seturi","წევრი","Member"],["მარიამ წიკლაური","Mariam Tsiklauri","თავმჯდომარის მოადგილე","Vice-Chair"]];
+const members=[["რატი სხირტლაძე", "Rati Skhirtladze"], ["ალექსანდრე ქარუმიძე", "Aleksandre Karumidze"], ["ქეთევან რეხვიაშვილი", "Ketevan Rekhviashvili"], ["ნინო პავლიაშვილი", "Nino Pavliashvili"], ["კონსტანტინე სტალინსკი", "Konstantine Stalinski"], ["ნიკოლოზ გაგნიძე", "Nikoloz Gagnidze"], ["თამარ გაჩეჩილაძე", "Tamar Gachechiladze"], ["გიორგი პაიჭაძე", "Giorgi Paitchadze"], ["მამუკა მონავარდისაშვილი", "Mamuka Monavardisashvili"], ["ეკა კახიძე", "Eka Kakhidze"], ["უჩა სეთური", "Ucha Seturi"], ["ირინე ვერძეული", "Irine Verdzeuli"], ["მერაბ ქათამაძე", "Merab Katamadze"], ["ანა ქეშელაშვილი", "Ana Keshelashvili"], ["ზვიად სულაბერიძე", "Zviad Sulaberidze"], ["მზია გოგილაშვილი", "Mzia Gogilashvili"], ["დავით ინანეიშვილი", "Davit Inaneishvili"], ["მარიამ წიკლაური", "Mariam Tsiklauri"], ["თამუნა ჭელიძე", "Tamuna Chelidze"], ["გიორგი გოთოშია", "Giorgi Gotoshia"]];
+const docs=[["ინტერნეტსაზოგადოება საქართველოს წესდება — ქართული","Charter of Internet Society Georgia — Georgian","PDF · 2026","docs/wesdeba-ka.pdf",1],["ინტერნეტსაზოგადოება საქართველოს წესდება — ინგლისური","Charter of Internet Society Georgia — English","PDF · 2026","docs/charter-en.pdf",1],["კონფიდენციალურობის პოლიტიკა","Privacy policy","Web"]];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const ico='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6M9 13h8M9 17h6"/></svg>';
 let L="ka";
@@ -338,8 +342,9 @@ function render(){
  document.getElementById("newsList").innerHTML=news.map(n=>`<li><span class="date">${esc(n.d)}</span><div><h3>${esc(k?n.ka:n.en)}</h3>${(k?n.ska:n.sen)?`<p>${esc(k?n.ska:n.sen)}</p>`:""}<span class="tag">${esc(n.t[k?0:1])}</span></div></li>`).join("");
  document.getElementById("tl").innerHTML=events.map(e=>`<li><span class="date">${esc(e.d)}</span><h3>${esc(k?e.ka:e.en)}</h3>${(k?e.ska:e.sen)?`<p>${esc(k?e.ska:e.sen)}</p>`:""}</li>`).join("");
  document.getElementById("acts").innerHTML=acts.map(a=>`<div><h3>${esc(k?a[0]:a[1])}</h3><p>${esc(k?a[2]:a[3])}</p></div>`).join("");
- document.getElementById("boardList").innerHTML=board.map(b=>{const n=k?b[0]:b[1];const i=n.split(" ").map(w=>w[0]).join("");return `<li><span class="av">${esc(i)}</span><span>${esc(n)}</span></li>`}).join("");
- document.getElementById("docsList").innerHTML=docs.map(d=>`<a href="${esc(d[3]||"https://isoc.ge/")}">${ico}<span><b>${esc(k?d[0]:d[1])}</b><small>${esc(d[2])}</small></span></a>`).join("");
+ document.getElementById("boardList").innerHTML=board.map(b=>{const n=k?b[0]:b[1];const i=n.split(" ").map(w=>w[0]).join("");return `<li><span class="av">${esc(i)}</span><span><b>${esc(n)}</b><br><small style="color:var(--mut)">${esc(k?b[2]:b[3])}</small></span></li>`}).join("");
+ document.getElementById("memList").innerHTML=members.map(m=>`<li>${esc(k?m[0]:m[1])}</li>`).join("");
+ document.getElementById("docsList").innerHTML=docs.map(d=>`<a href="${esc(d[3]||"https://isoc.ge/")}"${d[4]?' style="border-color:var(--red)"':""}>${ico}<span><b>${esc(k?d[0]:d[1])}</b><small>${esc(d[2])}</small></span></a>`).join("");
  document.getElementById("tbs").textContent=k?"თბილისი":"Tbilisi";
 }
 const tx=[...document.querySelectorAll("[data-en]")];
